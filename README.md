@@ -113,6 +113,6 @@ docker-assignment/
   [https://github.com/22319-glitch/domashno_docker](https://github.com/22319-glitch/domashno_docker)
 
 * **Docker Hub Хранилища на Образите**:  
-  * **Frontend**: [https://hub.docker.com/r/kaloyan22319/taskflow-frontend](https://hub.docker.com/r/kaloyan22319/taskflow-frontend)  
-  * **Backend**: [https://hub.docker.com/r/kaloyan22319/taskflow-backend](https://hub.docker.com/r/kaloyan22319/taskflow-backend)
+  * **Frontend**: https://hub.docker.com/layers/kaloyan22319/taskflow-frontend/latest/images/sha256:2b24c7cac7dd24806e40a34d71c0012cc2a20a90ba06086e4bc379a332369135?uu
+  * **Backend**: (https://hub.docker.com/layers/kaloyan22319/taskflow-backend/latest/images/sha256:739609551b96a80b5a9cbbc721cfdc7596de5f39a9f657501e9d27149addd60c?u)
 
