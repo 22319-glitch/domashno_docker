@@ -106,3 +106,13 @@ docker-assignment/
    Сменете имената на образите под ключовете `image:` за `frontend` и `backend` съответно във вашия `compose.yml` файл.
 
 ---
+
+## 6. Линкове за Предаване
+
+* **GitHub Хранилище (Сорс код и Docker конфигурация)**:  
+  [https://github.com/22319-glitch/domashno_docker](https://github.com/22319-glitch/domashno_docker)
+
+* **Docker Hub Хранилища на Образите**:  
+  * **Frontend**: [https://hub.docker.com/r/kaloyan22319/taskflow-frontend](https://hub.docker.com/r/kaloyan22319/taskflow-frontend)  
+  * **Backend**: [https://hub.docker.com/r/kaloyan22319/taskflow-backend](https://hub.docker.com/r/kaloyan22319/taskflow-backend)
+
